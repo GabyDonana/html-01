@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>/Cadastro</title>
+</head>
+<body>
+
+    <h1>Cadastro de Participante</h1>
+
+        <a href="#id-informacoes">Informações Básicas</a> | 
+        <a href="#id-preferencias">Preferências</a> | 
+        <a href="#id-observacoes">Observações</a>
+
+<hr>
+
+    <fieldset id="id-informacoes">
+        <legend>Informações Básicas</legend>
+        
+        <label>Nome Completo:</label><br>
+        <input type="text" name="nome"><br><br>
+
+        <label>E-mail:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>CPF:</label><br>
+        <input type="text" name="cpf">
+    </fieldset>
+
+    <br>
+
+    <fieldset id="id-preferencias">
+        <legend>Preferências</legend>
+        
+        <p>Escolha sua área de interesse:</p>
+        <input type="radio" id="ia" name="area">
+        <label for="ia">Inteligência Artificial</label><br>
+        
+        <input type="radio" id="web" name="area">
+        <label for="web">Desenvolvimento Web</label><br>
+        
+        <input type="radio" id="games" name="area" checked>
+        <label for="games">Games</label>
+
+        <p>Selecione os tópicos adicionais desejados:</p>
+        <input type="checkbox" id="ml">
+        <label for="ml">Machine Learning</label><br>
+        
+        <input type="checkbox" id="cloud">
+        <label for="cloud">Cloud</label><br>
+        
+        <input type="checkbox" id="iot">
+        <label for="iot">IoT</label>
+    </fieldset>
+
+    <br>
+
+    <fieldset id="id-observacoes">
+        <legend>Observações</legend>
+        <textarea rows="5" cols="40"></textarea>
+    </fieldset>
+
+    <br>
+
+    <button>Enviar Cadastro</button>
+
+    <hr>
+
+    <p>© 2026 - Evento Acadêmico</p>
+
+</body>
+</html>
