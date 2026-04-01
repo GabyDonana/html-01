@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <header>
+        <style>
+  body {
+    background-color: rgba(221, 117, 195, 0.247); 
+  }
+  h1 {
+    color: rgb(14, 5, 13);
+  }
+        </style>
+            <div style="background-color: #d367a293;"><h1>Glow Clinic</h1></div>
+            
+    </header>
+
+    <nav>
+        <a href="galeria.html">Galeria</a>
+            <br>
+        <a href="cadastro.html">Cadastro</a>
+            <br>
+        <a href="index.html">Inicio</a>
+    </nav>
+           
+<hr>
+
+    <h2>Formulário de Cadastro:</h2>
+
+    <form action="processa.php" method="POST">
+
+        <!-- Campo oculto -->
+        <input type="hidden" name="origem" value="cadastro_site">
+
+        <!-- 1. Dados Pessoais -->
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+
+            <label>Nome:</label><br>
+            <input type="text" name="nome" minlength="2" maxlength="50" autofocus placeholder="Digite seu nome completo" required><br><br>
+
+            <label>CPF:</label><br>
+            <input type="text" name="cpf" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" placeholder="000.000.000-00" required><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email" required><br><br>
+
+            <label>Telefone:</label><br>
+            <input type="tel" name="telefone" placeholder="(00) 00000-0000"><br><br>
+
+            <label>Data de Nascimento:</label><br>
+            <input type="date" name="data_nascimento"><br><br>
+
+            <label>Sexo:</label><br>
+            <input type="radio" name="sexo" value="feminino"> Feminino<br>
+            <input type="radio" name="sexo" value="masculino"> Masculino<br>
+            <input type="radio" name="sexo" value="outro"> Outro<br><br>
+
+        </fieldset>
+
+        <!-- 2. Endereço -->
+        <fieldset>
+            <legend>Endereço</legend>
+
+            <label>Logradouro:</label><br>
+            <select name="logradouro">
+                <option value="rua">Rua</option>
+                <option value="avenida">Avenida</option>
+                <option value="travessa">Travessa</option>
+            </select><br><br>
+
+            <label>Endereço:</label><br>
+            <input type="text" name="endereco"><br><br>
+
+            <label>Número:</label><br>
+            <input type="number" name="numero"><br><br>
+
+            <label>Cidade (somente leitura):</label><br>
+            <input type="text" name="cidade" value="Juiz de Fora" readonly><br><br>
+
+        </fieldset>
+
+        <!-- 3. Informações Adicionais -->
+        <fieldset>
+            <legend>Informações Adicionais</legend>
+
+            <label>Interesses:</label><br>
+            <input type="checkbox" name="interesses" value="esporte"> Esporte<br>
+            <input type="checkbox" name="interesses" value="musica"> Música<br>
+            <input type="checkbox" name="interesses" value="tecnologia"> Tecnologia<br><br>
+
+            <label>Mensagem:</label><br>
+            <textarea name="mensagem" rows="4" cols="40" placeholder="Escreva algo..."></textarea><br><br>
+
+            <label>Upload de arquivo:</label><br>
+            <input type="file" name="arquivo"><br><br>
+
+        </fieldset>
+
+        <!-- Botão de envio -->
+        <input type="submit" value="Cadastrar">
+
+    </form>
+
+</body>
+</html>
